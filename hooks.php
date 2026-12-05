@@ -103,11 +103,11 @@ class hooks_ksf_FA_Marketing extends hooks
      * Register module menus under Marketing application
      */
     function install_options($app) {
-        if ($app->id == 'orders' && method_exists($this, 'add_module_app')) {
-            $this->add_module_app('marketing_campaigns', _("Campaigns"), 'modules/ksf_FA_Marketing/index.php?view=campaigns', SA_ksf_FA_MarketingVIEW);
-            $this->add_module_app('marketing_leads', _("Leads"), 'modules/ksf_FA_Marketing/index.php?view=leads', SA_ksf_FA_MarketingVIEW);
-            $this->add_module_app('marketing_email_templates', _("Email Templates"), 'modules/ksf_FA_Marketing/index.php?view=email_templates', SA_ksf_FA_MarketingMANAGE);
-            $this->add_module_app('marketing_config', _("Marketing Config"), 'modules/ksf_FA_Marketing/index.php?view=config', SA_ksf_FA_MarketingMANAGE);
+        if ($app->id == 'orders') {
+            $app->add_rapp_function(0, 'marketing_campaigns', _("Campaigns"), 'modules/ksf_FA_Marketing/index.php?view=campaigns', SA_ksf_FA_MarketingVIEW);
+            $app->add_rapp_function(0, 'marketing_leads', _("Leads"), 'modules/ksf_FA_Marketing/index.php?view=leads', SA_ksf_FA_MarketingVIEW);
+            $app->add_rapp_function(0, 'marketing_email_templates', _("Email Templates"), 'modules/ksf_FA_Marketing/index.php?view=email_templates', SA_ksf_FA_MarketingMANAGE);
+            $app->add_rapp_function(0, 'marketing_config', _("Marketing Config"), 'modules/ksf_FA_Marketing/index.php?view=config', SA_ksf_FA_MarketingMANAGE);
         }
     }
 
