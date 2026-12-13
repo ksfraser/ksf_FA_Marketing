@@ -57,5 +57,5 @@ hook_invoke_all('marketing_project_template_applied', [
 
 ## Relationships
 
-**Use Cases:** `ksf_FA_Marketing/ProjectDcs/UC-MKT-001-social-media-push-for-sales-etc.md`
+**Use Cases:** `ksf_Marketing/ProjectDcs/UC-MKT-001-social-media-push-for-sales-etc.md`
 **Tests:** UAT-MKT-001
